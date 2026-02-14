@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Laporan Akhir - Joshua Orlando Handjaja</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin:0;
+      padding:0;
+      background:#f7efe6;
+      color:#222;
+    }
+    nav {
+      background:#e9e9ea;
+      padding:12px;
+      position:sticky;
+      top:0;
+      display:flex;
+      gap:16px;
+      justify-content:center;
+      z-index:1000;
+    }
+    nav a {
+      text-decoration:none;
+      color:#222;
+      font-weight:600;
+      padding:6px 10px;
+      border-radius:6px;
+      transition:background .2s;
+    }
+    nav a:hover { background:rgba(0,0,0,0.05); }
+    section {
+      padding:40px 20px;
+      max-width:900px;
+      margin:auto;
+    }
+    h1,h2,h3 { margin-bottom:12px; }
+    .card {
+      background:#fff;
+      border-radius:12px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      padding:20px;
+      margin-bottom:20px;
+    }
+    table {
+      width:100%;
+      border-collapse:collapse;
+      margin-top:12px;
+    }
+    th,td {
+      border:1px solid rgba(0,0,0,0.1);
+      padding:10px;
+      text-align:left;
+    }
+    th { background:#f0f0f0; }
+    img {
+      border-radius:6px;
+      margin:10px 0;
+      max-width:100%;
+    }
+    .number {
+      display:inline-block;
+      min-width:44px;
+      height:44px;
+      line-height:44px;
+      text-align:center;
+      border-radius:10px;
+      background:#fff;
+      color:#222;
+      font-weight:800;
+      margin-right:12px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.04);
+    }
+    .row { display:flex; gap:12px; align-items:flex-start; }
+    @media(max-width:700px){ .row{flex-direction:column;} }
+  </style>
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#biodata-sekolah">Biodata Sekolah</a>
+    <a href="#biodata-diri">Biodata Diri</a>
+    <a href="#bab1">Bab 1</a>
+    <a href="#bab2">Bab 2</a>
+    <a href="#bab3">Bab 3</a>
+  </nav>
+
+  <!-- MENU -->
+  <section id="menu">
+    <h1>MENU</h1>
+    <div class="card">
+      <p><a href="#biodata-sekolah">Biodata Sekolah</a></p>
+      <img src="logo kristamitra.png" height="200" width="125" alt="Logo Kristamitra">
+      <p><a href="#biodata-diri">Biodata Pribadi</a></p>
+      <img src="gambar memancing.jpeg" alt="Hobi memancing" width="300">
+      <p><a href="#bab1">Bab 1 Laporan Akhir</a></p>
+      <p><a href="#bab2">Bab 2 Laporan Akhir</a></p>
+      <p><a href="#bab3">Bab 3 Laporan Akhir</a></p>
+    </div>
+  </section>
+
+  <!-- BIODATA SEKOLAH -->
+  <section id="biodata-sekolah">
+    <h1>Biodata Sekolah</h1>
+    <div class="card">
+      <img src="logo kristamitra.png" width="150" height="250" alt="Logo SMP Kristamitra">
+      <h3>Visi Sekolah</h3>
+      <p>"Menjadi lembaga pendidikan Kristen yang membangun pribadi berkarakter Kristiani, unggul, relevan dengan perkembangan zaman, serta memberikan manfaat bagi masyarakat"</p>
+      <h3>Misi Sekolah</h3>
+      <ul>
+        <li>Mengembangkan potensi melalui SDM yang berdedikasi dan bermutu</li>
+        <li>Menciptakan generasi melek teknologi, kreatif, dan siap bersaing di dunia digital</li>
+      </ul>
+      <h3>Program Unggulan</h3>
+      <ul>
+        <li>Pendidikan berpusat pada Kristus</li>
+        <li>Pembelajaran teknologi digital (coding, robotik)</li>
+        <li>Kelas percakapan bahasa Inggris dengan guru native (Oxford Conversation Class)</li>
+      </ul>
+      <img src="matematika program.png" width="700" height="350" alt="Program sekolah">
+      <p>Kristamitra adalah salah satu sekolah penggerak di Kota Semarang:</p>
+      <img src="kristamitra sekolah penggerak.png" width="300" height="150" alt="Logo sekolah penggerak">
+
+      <h2>Informasi Umum</h2>
+      <table>
+        <tr><td>Nama Sekolah</td><td>SMP Kristamitra</td></tr>
+        <tr><td>NPSN</td><td>20331860</td></tr>
+        <tr><td>Alamat</td><td>Puri Eksekutif Blok II-A/12A</td></tr>
+        <tr><td>Kelurahan</td><td>TawangSari</td></tr>
+        <tr><td>Kecamatan</td><td>Semarang Barat</td></tr>
+        <tr><td>Kota</td><td>Kota Semarang</td></tr>
+        <tr><td>Provinsi</td><td>Jawa Tengah</td></tr>
+        <tr><td>Telepon</td><td>0247615988</td></tr>
+        <tr><td>Email</td><td>smpkm@kristamitra.sch.id</td></tr>
+        <tr><td>Website</td><td><a href="https://www.kristamitra.sch.id" target="_blank">www.kristamitra.sch.id</a></td></tr>
+        <tr><td>Kepala Sekolah</td><td>ST. Haryanto</td></tr>
+        <tr><td>Status</td><td>Swasta</td></tr>
+        <tr><td>Jenjang</td><td>SMP</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- BIODATA DIRI -->
+  <section id="biodata-diri">
+    <h1>Biodata Pribadi</h1>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>Jenis Informasi</th><th>Informasi</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <ul>
+                <li>Nama</li>
+                <li>Umur</li>
+                <li>Tanggal Lahir</li>
+                <li>Hobi</li>
+                <li>Sekolah</li>
+              </ul>
+            </td>
+            <td>
+              <ul>
+                <li>Joshua Orlando Handjaja</li>
+                <li>13 tahun</li>
+                <li>15 September 2011</li>
+                <li>Memancing dan main game</li>
+                <li>Kelas IXB SMP Kristamitra</li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <img src="gambar memancing.jpeg" width="400" height="200" alt="Hobi memancing">
+      <p>Gambaran dari hobi saya</p>
+      <img src="joshua.jpg" width="400" height="400" alt="Foto Joshua">
+    </div>
+  </section>
+
+  <!-- BAB 1 -->
+  <section id="bab1">
+    <h1>Pendahuluan</h1>
+    <div class="card">
+      <div class="row">
+        <div class="number">1.0</div>
+        <div>
+          <h2>Latar Belakang</h2>
+          <p>Tujuan saya membuat sensor ini karena banyak fasilitas umum belum menggunakan sensor pintu. Contohnya di Superindo, saat kita masuk terdengar suara yang menandakan ada orang masuk.</p>
+        </div>
+      </div
+<head>
+  <meta charset="UTF-8">
+  <title>Laporan Projek Mekatronik</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e6f2ff;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-wrap {
+      background-color: #333;
+      padding: 10px;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin: 40px 0;
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 8px;
+    }
+    section h1, section h2 {
+      text-align: center;
+    }
+    section img {
+      display: block;
+      margin: 10px auto;
+      max-width: 700px;
+    }
+    p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigasi -->
+  <div class="nav-wrap" role="navigation" aria-label="Menu bab">
+    <nav>
+      <ul>
+        <li><a href="#bab1">Bab 1</a></li>
+        <li><a href="#bab2">Bab 2</a></li>
+        <li><a href="#bab3">Bab 3</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- BAB 1 -->
+    <section id="bab1">
+      <h1>Pendahuluan</h1>
+      <p>Ringkasan latar belakang, tujuan, dan perkembangan projek mekatronik</p>
+
+      <h2>Latar Belakang</h2>
+      <p>Tujuan saya membuat sensor tersebut karena di banyak fasilitas umum belum menggunakan sensor pintu. Contoh yang sudah menggunakan adalah Superindo, saat kita masuk terdengar suara yang menandakan ada orang masuk.</p>
+
+      <h2>Tujuan</h2>
+      <p>Tujuan saya membuat rangkaian mekatronik ini adalah untuk mengetahui ada atau tidaknya orang yang masuk melalui pintu yang dipasangi sensor.</p>
+
+      <h2>Manfaat</h2>
+      <p>Sensor ini bermanfaat untuk mendeteksi keberadaan orang yang masuk melalui pintu tersebut.</p>
+    </section>
+
+    <!-- BAB 2 -->
+    <section id="bab2">
+      <h1>Alat dan Bahan</h1>
+
+      <h2>IC LM358</h2>
+      <img src="ic lm358.jpeg" alt="IC LM358">
+      <p><strong>Pengertian:</strong> IC LM358 adalah penguat operasional (op-amp) ganda berdaya rendah yang terdiri dari dua op-amp independen dalam satu paket.</p>
+      <p><strong>Fungsi:</strong> Memperkuat sinyal tegangan dan dapat digunakan dalam konfigurasi catu daya tunggal maupun ganda.</p>
+
+      <h2>Buzzer</h2>
+      <img src="buzzer.jpeg" alt="Buzzer">
+      <p><strong>Pengertian:</strong> Buzzer adalah perangkat elektronik yang menghasilkan suara atau beep dengan mengubah sinyal listrik menjadi getaran suara.</p>
+      <p><strong>Fungsi:</strong> Memberikan peringatan atau notifikasi berupa bunyi bip, alarm, atau nada sederhana.</p>
+
+      <h2>Resistor 330 Ohm</h2>
+      <img src="resistor 330.jpeg" alt="Resistor 330 Ohm">
+      <p><strong>Pengertian:</strong> Komponen pasif elektronik yang memiliki resistansi sebesar 330 ohm untuk menahan atau membatasi aliran arus listrik.</p>
+      <p><strong>Fungsi:</strong> Sebagai pembatas arus untuk melindungi komponen seperti LED dari kerusakan akibat arus berlebih.</p>
+
+      <h2>Photodioda</h2>
+      <img src="photodioda.jpeg" alt="Photodioda">
+      <p><strong>Pengertian:</strong> Dioda semikonduktor peka cahaya yang berfungsi mengubah energi cahaya menjadi sinyal listrik.</p>
+      <p><strong>Fungsi:</strong> Sebagai detektor atau penerima yang peka terhadap cahaya inframerah.</p>
+
+      <h2>IR LED</h2>
+      <img src="ir led.jpeg" alt="IR LED">
+      <p><strong>Pengertian:</strong> Komponen elektronik yang memancarkan cahaya dalam spektrum inframerah yang tidak terlihat oleh mata manusia.</p>
+      <p><strong>Fungsi:</strong> Sebagai pemancar cahaya inframerah untuk mendeteksi keberadaan objek.</p>
+
+      <h2>Resistor 10k</h2>
+      <img src="resistor 10k.jpeg" alt="Resistor 10k">
+      <p><strong>Pengertian:</strong> Komponen elektronik pasif yang memiliki resistansi sebesar 10.000 Ohm atau 10 kilo-ohm.</p>
+      <p><strong>Fungsi:</strong> Mengontrol aliran arus dan menurunkan tegangan dalam rangkaian elektronik.</p>
+
+      <h2>Potensiometer</h2>
+      <img src="potensiometer.jpeg" alt="Potensiometer">
+      <p><strong>Pengertian:</strong> Resistor variabel tiga terminal yang memungkinkan penyesuaian nilai resistansi atau tegangan dalam suatu rangkaian elektronik.</p>
+      <p><strong>Fungsi:</strong> Sebagai resistor variabel yang dapat diatur untuk membagi tegangan, mengontrol level sinyal, atau mengatur volume pada peralatan audio.</p>
+
+      <h2>Baterai 9V</h2>
+      <img src="baterai 9V.jpeg" alt="Baterai 9V">
+      <p><strong>Pengertian:</strong> Baterai 9V adalah sumber listrik bagi rangkaian.</p>
+      <p><strong>Fungsi:</strong> Menyediakan energi listrik pada berbagai perangkat elektronik, terutama yang membutuhkan daya stabil dan tegangan 9 volt.</p>
+
+      <h2>Breadboard</h2>
+      <img src="breadboard.jpeg" alt="Breadboard">
+      <p><strong>Pengertian:</strong> Papan sirkuit prototipe non-solder yang memungkinkan perakitan sirkuit elektronik untuk pengujian tanpa penyolderan permanen.</p>
+      <p><strong>Fungsi:</strong> Membuat prototipe sirkuit elektronik sementara tanpa perlu menyolder.</p>
+
+      <h2>Kabel Jumper</h2>
+      <img src="kabel jumper.jpeg" alt="Kabel Jumper">
+      <p><strong>Pengertian:</strong> Kabel pendek dengan konektor di kedua ujungnya yang digunakan untuk menyambungkan dua titik listrik tanpa perlu disolder.</p>
+      <p><strong>Fungsi:</strong> Menghubungkan dua titik atau lebih dalam sebuah rangkaian elektronik.</p>
+    </section>
+
+    <!-- BAB 3 -->
+    <section id="bab3">
+      <h1>Pembuatan Project</h1>
+
+      <h2>1. Alat, Bahan, dan Harga</h2>
+      <img src="Screenshot 2025-11-24 184126.png" alt="Daftar alat dan bahan 1">
+      <img src="Screenshot 2025-11-24 184143.png" alt="Daftar alat dan bahan 2">
+
+      <h2>2. Prinsip Kerja</h2>
+      <h3>IR Proximity</h3>
+      <img src="Screenshot 2025-11-24 211132.png" alt="Prinsip kerja IR Proximity" height="500" width="700">
+      <h3>Dark Sensor</h3>
+      <img src="Screenshot 2025-11-24 222801.png" alt="Prinsip kerja Dark Sensor" height="500" width="700">
+
+      <h2>3. Skema Rangkaian</h2>
+      <img src="ir proximity sencor.png" alt="Skema rangkaian IR Proximity" height="500" width="700">
+      <img src="dark sensor.jpg" alt="Skema rangkaian Dark Sensor" height="500" width="700">
+
+      <h2>4. Design Sketsa</h2>
+      <img src="sketsa maket.jpg" alt="Sketsa maket project" height="700" width="500">
+    </section>
+  </main>
+</body>
+<
